@@ -1,0 +1,27 @@
+﻿# MAPPO training template for DoubleIntegrator (n=8) aligned with GCBF+ settings.
+name: di_n8_shared
+num_agents: 8
+area_size: 4.0
+reference_env: DoubleIntegrator
+ppo:
+  n_rollout_threads: 16
+  episode_length: 32
+  num_env_steps: 5000000
+  lr: 0.0003
+  ppo_epoch: 10
+  num_mini_batch: 4
+  clip_param: 0.2
+  entropy_coef: 0.01
+  value_loss_coef: 0.5
+  hidden_size: 128
+  layer_N: 2
+  use_ReLU: true
+  use_feature_normalization: true
+export:
+  activation: relu
+  sample_count: 256
+  output_dir: bridge/artifacts/di_n8
+fusion:
+  loss_action_coef: 1.0e-4
+  horizon: 32
+  alpha: 1.0

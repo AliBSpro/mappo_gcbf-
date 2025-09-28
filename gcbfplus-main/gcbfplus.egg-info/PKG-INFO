@@ -1,0 +1,13 @@
+Metadata-Version: 2.1
+Name: gcbfplus
+Version: 0.0.0
+Summary: Jax Official Implementation of CoRL Paper: : S Zhang, O So, K Garg, C Fan: "GCBF+: A Neural Graph Control Barrier Function Framework for Distributed Safe Multi-Agent Control"
+Home-page: https://github.com/MIT-REALM/gcbfplus
+Author: Songyuan Zhang
+Author-email: szhang21@mit.edu
+License: UNKNOWN
+Platform: UNKNOWN
+License-File: LICENSE
+
+UNKNOWN
+

@@ -1,0 +1,28 @@
+# MAPPO training template for DoubleIntegrator (n=4) - Debug configuration
+name: di_n4_debug
+num_agents: 4
+area_size: 4.0
+reference_env: DoubleIntegrator
+ppo:
+  n_rollout_threads: 1  # 强制单线程
+  episode_length: 8
+  num_env_steps: 64  # 很少的步数用于测试
+  lr: 0.0003
+  ppo_epoch: 2  # 减少epoch
+  num_mini_batch: 1  # 减少mini batch
+  clip_param: 0.2
+  entropy_coef: 0.01
+  value_loss_coef: 0.5
+  hidden_size: 64  # 减少隐藏层大小
+  layer_N: 2
+  use_ReLU: true
+  use_feature_normalization: true
+  n_rays: 16  # 减少激光雷达射线数
+export:
+  activation: relu
+  sample_count: 32  # 减少采样数量
+  output_dir: bridge/artifacts/di_n4_debug
+fusion:
+  loss_action_coef: 1.0e-4
+  horizon: 8
+  alpha: 1.0
